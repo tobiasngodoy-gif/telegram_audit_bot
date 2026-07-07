@@ -1,0 +1,29 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="720" fill="#F4F7FB"/>
+  <rect x="36" y="36" width="1208" height="648" rx="28" fill="#FFFFFF" stroke="#D7E1EC"/>
+  <rect x="72" y="72" width="360" height="576" rx="24" fill="#0F172A"/>
+  <rect x="96" y="116" width="312" height="58" rx="18" fill="#1E293B"/>
+  <text x="118" y="152" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">Bot de Auditoria</text>
+  <rect x="96" y="208" width="280" height="116" rx="20" fill="#E0F2FE"/>
+  <text x="116" y="244" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">/status</text>
+  <text x="116" y="278" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="18">Solicita un resumen y un Excel</text>
+  <rect x="154" y="354" width="254" height="172" rx="20" fill="#22C55E"/>
+  <text x="176" y="390" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700">ESTADO DE AUDITORIA</text>
+  <text x="176" y="424" fill="#F0FDF4" font-family="Segoe UI, Arial, sans-serif" font-size="16">Mapa: catastro</text>
+  <text x="176" y="452" fill="#F0FDF4" font-family="Segoe UI, Arial, sans-serif" font-size="16">Tabla: parcelas</text>
+  <text x="176" y="480" fill="#F0FDF4" font-family="Segoe UI, Arial, sans-serif" font-size="16">Usuario: operador_01</text>
+  <text x="176" y="508" fill="#F0FDF4" font-family="Segoe UI, Arial, sans-serif" font-size="16">Referencia: 2026/07/01 - 08:30</text>
+  <rect x="470" y="72" width="730" height="576" rx="24" fill="#F8FAFC" stroke="#D7E1EC"/>
+  <rect x="506" y="112" width="658" height="62" rx="16" fill="#0F172A"/>
+  <text x="534" y="150" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">Auditoria_Completa.xlsx</text>
+  <rect x="506" y="206" width="658" height="380" rx="16" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <rect x="528" y="230" width="614" height="44" rx="10" fill="#2563EB"/>
+  <text x="546" y="259" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">Usuarios | Mapa | Tabla | Operacion | Referencia | Filas</text>
+  <rect x="528" y="290" width="614" height="48" rx="10" fill="#EFF6FF"/>
+  <text x="546" y="320" fill="#1E293B" font-family="Segoe UI, Arial, sans-serif" font-size="17">operador_01 | catastro | parcelas | UPDATE | Auditoria | 14892</text>
+  <rect x="528" y="350" width="614" height="48" rx="10" fill="#F8FAFC"/>
+  <text x="546" y="380" fill="#1E293B" font-family="Segoe UI, Arial, sans-serif" font-size="17">snapshot | obras | trazas | INICIAL | Estadistica | 420</text>
+  <rect x="528" y="410" width="614" height="48" rx="10" fill="#EFF6FF"/>
+  <text x="546" y="440" fill="#1E293B" font-family="Segoe UI, Arial, sans-serif" font-size="17">analista_02 | ambiente | rios | INSERT | Auditoria | 902</text>
+  <text x="506" y="624" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="20">Vista ilustrativa para el README. Reemplazala por capturas reales cuando quieras.</text>
+</svg>

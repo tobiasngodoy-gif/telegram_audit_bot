@@ -1,0 +1,11 @@
+<svg width="320" height="120" viewBox="0 0 320 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="120" rx="24" fill="#0B132B"/>
+  <rect x="24" y="24" width="72" height="72" rx="18" fill="#1C2541"/>
+  <path d="M44 70L59 55L70 66L82 46" stroke="#5BC0BE" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="44" cy="70" r="5" fill="#FFFFFF"/>
+  <circle cx="59" cy="55" r="5" fill="#FFFFFF"/>
+  <circle cx="70" cy="66" r="5" fill="#FFFFFF"/>
+  <circle cx="82" cy="46" r="5" fill="#FFFFFF"/>
+  <text x="118" y="54" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">Audit</text>
+  <text x="118" y="82" fill="#5BC0BE" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">Telegram Bot</text>
+</svg>

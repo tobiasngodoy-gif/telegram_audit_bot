@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+.Python
+.venv/
+venv/
+env/
+.env
+.env.*
+*.xlsx
+*.log
+.DS_Store
+Thumbs.db
